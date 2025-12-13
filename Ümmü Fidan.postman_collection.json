@@ -1,0 +1,566 @@
+{
+	"info": {
+		"_postman_id": "d571a607-d91c-415f-901d-6d1a6a85ab4a",
+		"name": "Ümmü Fidan",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50741177",
+		"_collection_link": "https://ummufdn04-8324749.postman.co/workspace/%C3%9Cmm%C3%BC-Fidan's-Workspace~addad171-74bf-4cba-8754-bba9336aeffe/collection/50741177-d571a607-d91c-415f-901d-6d1a6a85ab4a?action=share&source=collection_link&creator=50741177"
+	},
+	"item": [
+		{
+			"name": "Add Venue",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "barida cam  kafe",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "Süleyman Demirel Üniversitesi",
+							"type": "text"
+						},
+						{
+							"key": "foodanddrink",
+							"value": "kahve",
+							"type": "text"
+						},
+						{
+							"key": "lat",
+							"value": "45",
+							"type": "text"
+						},
+						{
+							"key": "long",
+							"value": "11",
+							"type": "text"
+						},
+						{
+							"key": "days1",
+							"value": "Pazartesi-Cuma",
+							"type": "text"
+						},
+						{
+							"key": "open1",
+							"value": "7",
+							"type": "text"
+						},
+						{
+							"key": "close1",
+							"value": "11",
+							"type": "text"
+						},
+						{
+							"key": "isClosed1",
+							"value": "false",
+							"type": "text"
+						},
+						{
+							"key": "open2",
+							"value": "8",
+							"type": "text"
+						},
+						{
+							"key": "close2",
+							"value": "11",
+							"type": "text"
+						},
+						{
+							"key": "isClosed2",
+							"value": "true",
+							"type": "text"
+						},
+						{
+							"key": "days2",
+							"value": "Cumartesi",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Venue",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Venue",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "name",
+							"value": "taş kafe",
+							"type": "text"
+						},
+						{
+							"key": "address",
+							"value": "süleyman demirel üniversitesi",
+							"type": "text"
+						},
+						{
+							"key": "foodanddrink",
+							"value": "çay",
+							"type": "text"
+						},
+						{
+							"key": "lat",
+							"value": "78",
+							"type": "text"
+						},
+						{
+							"key": "long",
+							"value": "56",
+							"type": "text"
+						},
+						{
+							"key": "days1",
+							"value": "pazartesi",
+							"type": "text"
+						},
+						{
+							"key": "open1",
+							"value": "7",
+							"type": "text"
+						},
+						{
+							"key": "close1",
+							"value": "11",
+							"type": "text"
+						},
+						{
+							"key": "isClosed1",
+							"value": "false",
+							"type": "text"
+						},
+						{
+							"key": "open2",
+							"value": "8",
+							"type": "text"
+						},
+						{
+							"key": "close2",
+							"value": "12",
+							"type": "text"
+						},
+						{
+							"key": "isClosed2",
+							"value": "true",
+							"type": "text"
+						},
+						{
+							"key": "days2",
+							"value": "salı-cumartesi",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Venue",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List Nearby Venues",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues?lat=37&long=35",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues"
+					],
+					"query": [
+						{
+							"key": "lat",
+							"value": "37"
+						},
+						{
+							"key": "long",
+							"value": "35"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Comment",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "author",
+							"value": "Ümmü",
+							"type": "text"
+						},
+						{
+							"key": "rating",
+							"value": "5",
+							"type": "text"
+						},
+						{
+							"key": "text",
+							"value": "Çaylar çok güzel.",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27/comments",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27",
+						"comments"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Comment",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27/comments/693d9f5fc9439e3d0722e4d2",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27",
+						"comments",
+						"693d9f5fc9439e3d0722e4d2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Comment",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "author",
+							"value": "Beyza",
+							"type": "text"
+						},
+						{
+							"key": "rating",
+							"value": "1",
+							"type": "text"
+						},
+						{
+							"key": "text",
+							"value": "Kahveleri beğenmedim.",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27/comments/693d9f5fc9439e3d0722e4d2",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27",
+						"comments",
+						"693d9f5fc9439e3d0722e4d2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Comment",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {\r",
+							"    pm.response.to.have.status(200);\r",
+							"});"
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": []
+				},
+				"url": {
+					"raw": "https://mekanbul-backend-omega.vercel.app/api/venues/693d9c9940f5ad1faeba4c27/comments/693d9f5fc9439e3d0722e4d2",
+					"protocol": "https",
+					"host": [
+						"mekanbul-backend-omega",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"venues",
+						"693d9c9940f5ad1faeba4c27",
+						"comments",
+						"693d9f5fc9439e3d0722e4d2"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
