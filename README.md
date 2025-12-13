@@ -99,19 +99,19 @@ Başarılı Postman isteklerine ait ekran görüntüleri `tests` klasöründe tu
 
 | Yorum Ekleme |
 |--------------|
-| <img src="tests/AddComments.png" alt="Add Comment" width="1500"> |
+| <img src="tests/AddComment.png" alt="Add Comment" width="1500"> |
 
 | Yorum Getirme |
 |---------------|
-| <img src="tests/GetComments.png" alt="Get Comment" width="1500"> |
+| <img src="tests/GetComment.png" alt="Get Comment" width="1500"> |
 
 | Yorum Güncelleme |
 |------------------|
-| <img src="tests/UpdateComments.png" alt="Update Comment" width="1500"> |
+| <img src="tests/UpdateComment.png" alt="Update Comment" width="1500"> |
 
 | Yorum Silme |
 |-------------|
-| <img src="tests/DeleteComments.png" alt="Delete Comment" width="1500"> |
+| <img src="tests/DeleteComment.png" alt="Delete Comment" width="1500"> |
 
 Bu görseller, her endpoint için başarılı istek/cevap örneklerini görmenize yardımcı olur.
 
