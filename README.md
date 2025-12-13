@@ -67,7 +67,7 @@ Tüm API endpointleri `/api` prefix'i altında yayınlanır.
 
 Testler için kullanılan Postman koleksiyonu proje kök dizininde bulunur:
 
-- [`Ümmü Fidan.postman_collection.json`](Ümmü%Fidan.postman_collection.json)
+- [`Ümmü Fidan.postman_collection.json`](Ümmü%20Fidan.postman_collection.json)
 
 Bu dosyayı Postman'e import ederek istekleri hem lokal sunucuya hem de Vercel üzerinde çalışan API'ye gönderebilirsiniz.
 
